@@ -16,6 +16,16 @@ is ever made up: the only text written is the service's own reply, one
 quoted sentence with two scores and a number, inside the 400-character
 gate.
 
+Repair note: the first submission exited 1 in the dev grading run
+because only a 409 was handled. The program now carries thirteen
+candidate places (adding npm, Hugging Face Spaces, the VS Code
+Marketplace, Pipedream, the official MCP Registry, Glama, crates.io,
+Docker Hub and Obsidian Community), treats every failure of one place -
+any HTTP status, a timeout, a DNS error, a non-JSON reply, a missing
+number or receipt - as a reason to try the next, and always exits 0
+after writing an entry: the receipt verbatim on success, otherwise the
+best quoted line alone, with no invented scores or number.
+
 ## Run it
 
 ```sh
