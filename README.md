@@ -12,7 +12,9 @@ template library's AI category, in that order; a place already held by
 whoever brought it first answers 409 and the program moves to the next
 candidate, landing on exactly one place per run. It then answers the
 scout's question and prints `the_receipt` exactly as returned. No receipt
-is ever made up: the only text written is the service's own reply.
+is ever made up: the only text written is the service's own reply, one
+quoted sentence with two scores and a number, inside the 400-character
+gate.
 
 ## Run it
 
